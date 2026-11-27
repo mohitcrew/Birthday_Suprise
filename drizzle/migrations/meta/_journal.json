@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1794510416429,
+      "tag": "0000_birthday_content_access",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1794510516439,
+      "tag": "0001_birthday_audio_setting",
+      "breakpoints": true
+    }
+  ]
+}
