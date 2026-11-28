@@ -2,8 +2,8 @@ import { describe, expect, it } from 'vitest';
 import { defaultLetter, defaultSettings } from '@/lib/birthday-content';
 
 describe('birthday surprise defaults', () => {
-  it('does not invent a recipient name or birthday date', () => {
-    expect(defaultSettings.recipient_name).toBe('');
+  it('uses the provided recipient name without inventing a birthday date', () => {
+    expect(defaultSettings.recipient_name).toBe('Jhansi');
     expect(defaultSettings.birthday_date).toBeNull();
   });
   it('starts with music disabled until a visitor chooses to play', () => {

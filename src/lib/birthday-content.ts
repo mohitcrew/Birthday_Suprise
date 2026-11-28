@@ -25,7 +25,7 @@ export type GalleryPhoto = {
 
 export const defaultSettings: BirthdaySettings = {
   id: 1,
-  recipient_name: '',
+  recipient_name: 'Jhansi',
   sender_name: '',
   birthday_date: null,
   website_title: 'A little surprise for you',
